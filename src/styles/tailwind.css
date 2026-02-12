@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* stylelint-disable-next-line at-rule-no-unknown */
+@source "../**/*.{js,ts,jsx,tsx}";
+
+@import 'tw-animate-css';
